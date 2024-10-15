@@ -1,4 +1,4 @@
-1. Introduction
+1. [Introduction](./)
 2. Common settings_
    1. Markdown overcharge
    2. Extensions
