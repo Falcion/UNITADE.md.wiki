@@ -6,10 +6,10 @@
    4. [Case-insensitive extensions mode][4]
 
 - [Working with registries of Obsidian][5]
-   1. Hard-deleting registries
-   2. Unloading registries
-   3. Hard-loading registries
-   4. Reloading registries
+   1. [Hard-deleting registries][6]
+   2. [Unloading registries][7]
+   3. [Hard-loading registries][8]
+   4. [Reloading registries][9]
 
 - Error handling
    1. Silencing errors
@@ -43,3 +43,7 @@
 [3]: https://github.com/Falcion/UNITADE.md/wiki/Mobile-extensions
 [4]: https://github.com/Falcion/UNITADE.md/wiki/Case-insensitive-extensions-mode
 [5]: https://github.com/Falcion/UNITADE.md/wiki/Working-with-registries-of-Obsidian
+[6]: https://github.com/Falcion/UNITADE.md/wiki/Hard-deleting-registries
+[7]: https://github.com/Falcion/UNITADE.md/wiki/Unloading-registries
+[8]: https://github.com/Falcion/UNITADE.md/wiki/Hard-loading-registries
+[9]: https://github.com/Falcion/UNITADE.md/wiki/Reloading-registries
