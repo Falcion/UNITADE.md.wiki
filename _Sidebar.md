@@ -1,5 +1,5 @@
-1. [Introduction](./)
-2. Common settings_
+- [Introduction](./)
+- **Common settings**
    1. Markdown overcharge
    2. Extensions
    3. Mobile extensions
