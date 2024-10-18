@@ -8,7 +8,7 @@ it triggers a method that reloads the registry, restoring the default configurat
 of extensions.
 
 > [!Important]
-> If you type default extensions, like mp4 or pdf, in any setting of UNITADE,
+> If you type default extensions, like `mp4` or `pdf`, in any setting of UNITADE,
 > they will be treated like custom extensions, not default ones. This means
 > they will also be deleted from Obsidian's registry.
 
