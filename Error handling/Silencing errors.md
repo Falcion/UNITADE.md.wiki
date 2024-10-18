@@ -1,5 +1,5 @@
 Error silencing is an error-handling strategy in UNITADE and a common feature in
-the plugin'ssettings, allowing you to "silence" all errors and redirect their
+the plugin's settings, allowing you to "silence" all errors and redirect their
 notifications to the developer console. This fits into the broader philosophy
 called "shut up and just work" (SAJW). This feature ensures that errors encountered
 during the plugin's operation do not disrupt the user experience. Instead of displaying
