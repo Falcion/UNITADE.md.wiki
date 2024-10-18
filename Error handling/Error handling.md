@@ -79,4 +79,7 @@ Globally, errors thrown by UNITADE can be categorized in 3 groups:
    errors"), this errors do not have any direct example, because most of the time
    when they appear Obsidian or UNITADE are crashing/not launching correctly.
 
+> [!Note]
+> You can silence errors, more about it in the specified article.
+
 [0]: https://github.com/Falcion/UNITADE.md/issues/70
