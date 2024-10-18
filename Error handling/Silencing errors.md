@@ -56,7 +56,7 @@ private __tryApply(filetype: string, view: string): void {
 ```
 
 In this snippet, when a file extension fails to register, the error is caught and
-logged in the console if "Error Silencing" is active. If error silencing is disabled,
+logged in the console if "error eilencing" is active. If error silencing is disabled,
 a notification is shown to the user (via the OS), and the error is logged using
 `console.error()`, which also notifies the user through Obsidian's UI.
 
