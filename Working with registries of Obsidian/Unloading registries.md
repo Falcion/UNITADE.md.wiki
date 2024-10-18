@@ -3,8 +3,9 @@ of which is the "Force-unload" functionality. This feature simulates disabling a
 plugin by reloading the registry of extensions in the vault to its default state.
 
 Upon clicking, this button causes the plugin to imitate the process of disabling
-extensions without actually removing them. Instead, it triggers a method that reloads
-the registry, restoring the default configuration of extensions.
+itself, causing disable of the extensions without actually removing them. Instead,
+it triggers a method that reloads the registry, restoring the default configuration
+of extensions.
 
 > [!Important]
 > If you type default extensions, like mp4 or pdf, in any setting of UNITADE,
