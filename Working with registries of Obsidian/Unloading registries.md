@@ -16,8 +16,7 @@ Here is an example code of this trigger-method (it may differ in the source code
 ```typescript
 private __unapply(upt_settings: UNITADE_SETTINGS): void {
     if (this.is_mobile) {
-        this.__unapplyCfg(this.settings.mobile_settings.extensions ?? 
-        this.settings.extensions, upt_settings.markdown_overcharge);
+        this.__unapplyCfg(this.settings.mobile_settings.extensions ?? this.settings.extensions, upt_settings.markdown_overcharge);
     } else {
         this.__unapplyCfg(this.settings.extensions, upt_settings.markdown_overcharge);
     }
