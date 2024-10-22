@@ -34,6 +34,15 @@
   - [About views and registries][32]
   - [About files and workspaces][33]
   - [Phantom views and extensions][34]
+  - [Custom views][35]
+    - [View (Codemirror) - UNITADE_VIEW][36]
+    - [View (Sourcecode) - UNITADE_VIEW_CODE][37]
+- [Modals][38]
+  - [Create file with extension][39]
+  - [Edit file extension][40]
+  - [Edit extension of multiple files][41]
+  - [Rename multiple files][42]
+  - [Rename folder][43]
 
 [0]: https://github.com/Falcion/UNITADE.md/wiki/Common-settings
 [1]: https://github.com/Falcion/UNITADE.md/wiki/Markdown-overcharge
@@ -70,3 +79,12 @@
 [32]: https://github.com/Falcion/UNITADE.md/wiki/About-views-and-registries
 [33]: https://github.com/Falcion/UNITADE.md/wiki/About-files-and-workspaces
 [34]: https://github.com/Falcion/UNITADE.md/wiki/Phantom-views-and-extensions
+[35]: https://github.com/Falcion/UNITADE.md/wiki/Custom-views
+[36]: https://github.com/Falcion/UNITADE.md/wiki/View-(Codemirror)---UNITADE_VIEW
+[37]: https://github.com/Falcion/UNITADE.md/wiki/View-(Sourcecode)---UNITADE_VIEW_CODE
+[38]: https://github.com/Falcion/UNITADE.md/wiki/
+[39]: https://github.com/Falcion/UNITADE.md/wiki/
+[40]: https://github.com/Falcion/UNITADE.md/wiki/
+[41]: https://github.com/Falcion/UNITADE.md/wiki/
+[42]: https://github.com/Falcion/UNITADE.md/wiki/
+[43]: https://github.com/Falcion/UNITADE.md/wiki/
