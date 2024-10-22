@@ -39,9 +39,20 @@ file.data.json
 Name: 'file'
 Extension: 'data.json'
 
-# Output:
+# Intermediate output (if "case-insensitive mode enabled"):
 ['data.json']
+
+# Output (if "case-insensitive mode enabled"):
+['data.jsoN', 'Data.json', 'Data.jsoN', 'DAta.JSoN' ...]
 ```
+
+> [!Warning]
+> Keep in mind, OLR system, if "case-insensitive extensions" enabled, every
+> extension would be registered through $O(n*2^n)$ function of generating variants
+> of extensions.
+>
+> More about it:
+> ["Case-insensitive extensions mode"][0]
 
 **Here is an example of the program implementation:**
 
@@ -89,3 +100,5 @@ if (this.settings.is_onload) {
 > it may cause bugs and lags when used with other plugins or infrastructures. For
 > example, the `MAKE.md` plugin for Obsidian or `npm` modules initialization can
 > lead to crashes not only of the app but also of the entire machine running Obsidian.
+
+[0]: https://github.com/Falcion/UNITADE.md/wiki/Case-insensitive-extensions-mode
