@@ -1,15 +1,21 @@
 > [!Note]  
 > This setting is dedicated to "ignore mode," meaning it works ONLY FOR  
 > OLR/OLUR systems.  
->  
+>
 > More about it:  
 > ["Ignore mode"][0]  
   
 [0]: https://github.com/Falcion/UNITADE.md/wiki/Ignore-mode  
   
-This feature is very different from "ignoring extensions." It not only works on extensions but on entire arrays of files. It expects specific and hardcoded input to function properly. If you are unfamiliar with regexp (regular expressions), it is recommended not to touch this feature.  
+This feature is very different from "ignoring extensions." It not only works on
+extensions but on entire arrays of files. It expects specific and hardcoded input
+to function properly. If you are unfamiliar with regexp (regular expressions), it
+is recommended not to touch this feature.  
   
-It uses the default `RegExpConstructor` (`RegExp`) built into JavaScript. It does not send any custom flags during the testing procedure of a filename with a given regular expression. Additionally, before applying the "mask," it attempts to parse it from a string into the regexp (see `_mask` assignment).  
+It uses the default `RegExpConstructor` (`RegExp`) built into JavaScript. It does
+not send any custom flags during the testing procedure of a filename with a given
+regular expression. Additionally, before applying the "mask," it attempts to parse
+it from a string into the regexp (see `_mask` assignment).  
   
 **Here is an example of the program implementation (may differ in source):**  
   
