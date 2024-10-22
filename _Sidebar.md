@@ -82,9 +82,9 @@
 [35]: https://github.com/Falcion/UNITADE.md/wiki/Custom-views
 [36]: https://github.com/Falcion/UNITADE.md/wiki/View-(Codemirror)---UNITADE_VIEW
 [37]: https://github.com/Falcion/UNITADE.md/wiki/View-(Sourcecode)---UNITADE_VIEW_CODE
-[38]: https://github.com/Falcion/UNITADE.md/wiki/
-[39]: https://github.com/Falcion/UNITADE.md/wiki/
-[40]: https://github.com/Falcion/UNITADE.md/wiki/
-[41]: https://github.com/Falcion/UNITADE.md/wiki/
-[42]: https://github.com/Falcion/UNITADE.md/wiki/
-[43]: https://github.com/Falcion/UNITADE.md/wiki/
+[38]: https://github.com/Falcion/UNITADE.md/wiki/Modals
+[39]: https://github.com/Falcion/UNITADE.md/wiki/Create-file-with-extension
+[40]: https://github.com/Falcion/UNITADE.md/wiki/Edit-file-extension
+[41]: https://github.com/Falcion/UNITADE.md/wiki/Edit-extension-of-multiple-files
+[42]: https://github.com/Falcion/UNITADE.md/wiki/Rename-multiple-files
+[43]: https://github.com/Falcion/UNITADE.md/wiki/Rename-folder
