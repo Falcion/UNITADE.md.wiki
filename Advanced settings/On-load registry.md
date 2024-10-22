@@ -54,7 +54,7 @@ Extension: 'data.json'
 > More about it:
 > ["Case-insensitive extensions mode"][0]
 
-**Here is an example of the program implementation:**
+**Here is an example of the program implementation (may differ in source):**
 
 ```typescript
 if (this.settings.is_onload) {
