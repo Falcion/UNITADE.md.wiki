@@ -37,8 +37,8 @@ computational resources.
 
 **Little graphs to visualize computational differences:**
 
-![graph1](https://github.com/Falcion/UNITADE.md/blob/update/v3.0.0/docs/images/image001.png?raw=true)
-![graph2](https://github.com/Falcion/UNITADE.md/blob/update/v3.0.0/docs/images/image003.png?raw=true)
+![graph1](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/image001.png?raw=true)
+![graph2](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/image003.png?raw=true)
 
 > [!Important]
 > Note how in the second graph the data is not in sync with the math graph
