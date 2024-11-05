@@ -35,4 +35,3 @@ improved reliability and maintainability.
 
 [0]: https://obsidian.md/
 [1]: https://microsoft.github.io/monaco-editor/
-[2]: https://code.visualstudio.com/
