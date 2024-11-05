@@ -31,3 +31,32 @@ onto the next line instead of extending horizontally off-screen.
 > Word wrapping behavior is largely dependent on screen width.
 
 ![word_wrapping_preview](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/word_wrapping_preview.gif)
+
+### Theme
+
+Code editor module supports multiple vanilla themes and one exclusive mode for them: "AUTO" mode for themes, which when equipped automatically changes theme of an editor accordingly to Obsidian's theme.
+
+Remaining themes are:
+
+- [`vs-dark` (Visual Studio Dark)](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/vs-dark-preview)
+- [`vs` (Visual Studio Light)](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/vs-light-preview)
+- [`hc-black (Pitch Black)`](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/hc-light-preview)
+- [`hc-light (Pitch Light)`](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/hc-light-preview)
+
+Represented in code  as (may differ in source):
+
+```typescript
+/**
+ * Initial theme to be used for rendering.
+ * The current out-of-the-box available themes are: 'vs' (default), 'vs-dark', 'hc-black', 'hc-light.**/
+public static themes: Record<string, string> = {
+'vs-dark': 'DARK',
+'vs': 'LIGHT',
+'hc-black': 'PITCH-BLACK',
+'hc-light': 'PITCH-LIGHT',
+'auto': 'AUTO'
+};
+```
+
+> [!Note]
+> In theory, UNITADE with help of custom contributions and contributors may support custom themes just like any "monaco-dependent" code editor.
