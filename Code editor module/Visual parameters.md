@@ -34,7 +34,9 @@ onto the next line instead of extending horizontally off-screen.
 
 ### Theme
 
-Code editor module supports multiple vanilla themes and one exclusive mode for them: "AUTO" mode for themes, which when equipped automatically changes theme of an editor accordingly to Obsidian's theme.
+Code editor module supports multiple vanilla themes and one exclusive mode for them:
+"AUTO" mode for themes, which when equipped automatically changes theme of an editor
+accordingly to Obsidian's theme.
 
 Remaining themes are:
 
@@ -59,4 +61,5 @@ public static themes: Record<string, string> = {
 ```
 
 > [!Note]
-> In theory, UNITADE with help of custom contributions and contributors may support custom themes just like any "monaco-dependent" code editor.
+> In theory, UNITADE with help of custom contributions and contributors may support
+> custom themes just like any "monaco-dependent" code editor.
