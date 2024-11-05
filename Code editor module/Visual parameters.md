@@ -38,10 +38,10 @@ Code editor module supports multiple vanilla themes and one exclusive mode for t
 
 Remaining themes are:
 
-- [`vs-dark` (Visual Studio Dark)](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/vs-dark-preview)
-- [`vs` (Visual Studio Light)](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/vs-light-preview)
-- [`hc-black (Pitch Black)`](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/hc-light-preview)
-- [`hc-light (Pitch Light)`](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/hc-light-preview)
+- [`vs-dark` (Visual Studio Dark)](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/vs-dark-preview.png)
+- [`vs` (Visual Studio Light)](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/vs-light-preview.png)
+- [`hc-black` (Pitch Black)](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/hc-light-preview.png)
+- [`hc-light` (Pitch Light)](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/hc-light-preview.png)
 
 Represented in code  as (may differ in source):
 
