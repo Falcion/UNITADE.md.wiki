@@ -10,7 +10,7 @@ observer pattern and [Monaco Editor][0] technology, allowing UNITADE to offer
 the same code-editing experience as [VS Code][1], along with some of its core
 visual aspects.
 
-![code_editor_preview](https://github.com/user-attachments/assets/4ae47dad-df8c-4bd2-ba55-b9d840df6368)
+![code_editor_preview](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/code_editor_preview.gif)
 
 > [!Important]
 > On mobile devices or machines with limited computational power, the code editor
