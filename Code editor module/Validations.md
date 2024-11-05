@@ -1,7 +1,7 @@
 UNITADE enhances the editing experience within [Obsidian][0] by integrating the
-[Monaco Editor][1], widely used in applications like [VS Code][2]. A key feature
-of this plugin is its support for semantic and syntax validations, helping users
-maintain code quality and catch errors early in the development process.
+[Monaco Editor][1]. A key feature of this technology is its support for semantic
+and syntax validations, helping user maintain code quality and catch errors early
+in the development process.
 
 ### Syntax validation
 
