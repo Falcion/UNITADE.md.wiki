@@ -47,3 +47,10 @@ you to programmatically verify what occurs.
 
 > [!Important]
 > While debug mode can be helpful, it only exists in specific blocks of code.
+
+**Example of console output (may differ in source):**
+
+```powershell
+[592266.8000001907]: CAUSED UNLOADING FUNCTION! plugin:unitade:159279
+[594106.4000000954]: CAUSED LOADING FUNCTION! plugin:unitade:159287
+```
