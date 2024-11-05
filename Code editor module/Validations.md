@@ -3,7 +3,7 @@ UNITADE enhances the editing experience within [Obsidian][0] by integrating the
 of this plugin is its support for semantic and syntax validations, helping users
 maintain code quality and catch errors early in the development process.
 
-### Syntax Validation
+### Syntax validation
 
 Syntax validation involves checking the code for syntactical correctness, ensuring
 it adheres to the grammar and structure defined by the programming language in use.
@@ -18,7 +18,7 @@ time as users type, providing instant feedback and helping to reduce debugging t
 > In UNITADE, Monaco’s language schema workers are isolated, and advanced IntelliSense
 > schemas are not provided, so syntax validation may sometimes be limited.
 
-### Semantic Validation
+### Semantic validation
 
 Semantic validation extends beyond syntax checks, evaluating the code's meaning.
 This validation detects logical errors, type mismatches, and other issues not
