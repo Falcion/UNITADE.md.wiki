@@ -1,7 +1,12 @@
-UNITADE enhances the editing experience within [Obsidian][0] by integrating the
-[Monaco Editor][1]. A key feature of this technology is its support for semantic
+UNITADE enhances the editing experience within default markdown-editing by integrating
+the [Monaco Editor][1]. A key feature of this technology is its support for semantic
 and syntax validations, helping user maintain code quality and catch errors early
 in the development process.
+
+> [!Important]
+> In UNITADE, editor's language schema workers are isolated, and advanced helpers
+> schemas may be not provided, so syntax validation may sometimes be limited or even
+> doesn't appear to work.
 
 ### Syntax validation
 
@@ -10,14 +15,6 @@ it adheres to the grammar and structure defined by the programming language in u
 This validation is essential for identifying issues such as missing brackets, incorrect
 keywords, or improperly structured statements.
 
-Within the [Monaco Editor][1], syntax validation can be toggled using the `syntaxValidation`
-option. When enabled, the editor highlights syntax errors (if possible) in real
-time as users type, providing instant feedback and helping to reduce debugging time.
-
-> [!Important]
-> In UNITADE, Monaco’s language schema workers are isolated, and advanced IntelliSense
-> schemas are not provided, so syntax validation may sometimes be limited.
-
 ### Semantic validation
 
 Semantic validation extends beyond syntax checks, evaluating the code's meaning.
@@ -25,13 +22,4 @@ This validation detects logical errors, type mismatches, and other issues not
 immediately apparent from syntax alone, such as using a variable before it is
 declared or calling a function with incorrect arguments.
 
-Using [Monaco Editor][1] enables semantic validation through the `semanticValidation`
-option. Activating this feature provides a comprehensive code analysis, leading to
-improved reliability and maintainability.
-
-> [!Important]
-> In UNITADE, Monaco’s language schema workers are isolated, and advanced IntelliSense
-> schemas are not provided, so syntax validation may sometimes be limited.
-
-[0]: https://obsidian.md/
 [1]: https://microsoft.github.io/monaco-editor/
