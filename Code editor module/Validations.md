@@ -5,8 +5,8 @@ in the development process.
 
 > [!Important]
 > In UNITADE, editor's language schema workers are isolated, and advanced helpers
-> schemas may be not provided, so syntax validation may sometimes be limited or even
-> doesn't appear to work.
+> schemas may be not provided, so syntax and semantic validation may sometimes be
+> limited or even doesn't appear to work.
 
 ### Syntax validation
 
