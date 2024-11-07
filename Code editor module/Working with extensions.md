@@ -6,7 +6,7 @@ extensions have specific behaviors.
 
 > [!Warning]
 > This page is closely related to a page on a similar topic, which may be helpful
-> to review:
+> to review:\
 > ["Extensions"][2]
 
 The Code Editor module's native extension system (referred to here as "extensions-as-code")
@@ -15,14 +15,14 @@ is distinct from the markdown extension system, yet operates under similar princ
 view rather than markdown. While this process is familiar to the user, it involves
 several internal considerations:
 
-1. **Do not repeat extensions from the extensions-as-markdown system**—doing so may
-   lead to crashes or failure in recognition.
+1. **Do not repeat extensions from the extensions-as-markdown system** — doing so
+   may lead to crashes or failure in recognition.
 2. **The extensions-as-code system is case-insensitive**, so using too many combinations
    could consume extra resources (or even exhaust them). For more information:
    - [Case-insensitive extensions mode][4]
 3. **This mode assigns a `codeview` type of view** to the extensions specified, allowing
-   users to "implement" the Code Editor module even without directly using it by
-   establishing a grouped extensions system. For details, see:
+   users to "implement" the Code Editor module even without directly using this mode
+   by establishing a grouped extensions system. For details, see:
    - [Grouped extensions][20]
 
 Extensions-as-markdown and extensions-as-code often compete over view assignments,
