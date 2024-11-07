@@ -26,6 +26,7 @@
   - [Minimapping][24]
   - [Validations][25]
   - [Working with fonts][26]
+  - [Hotkeys][44]
 - [Additionals][27]
   - [Debug mode][28]
 - [Compatibility module][29]
@@ -88,3 +89,4 @@
 [41]: https://github.com/Falcion/UNITADE.md/wiki/Edit-extension-of-multiple-files
 [42]: https://github.com/Falcion/UNITADE.md/wiki/Rename-multiple-files
 [43]: https://github.com/Falcion/UNITADE.md/wiki/Rename-folder
+[44]: https://github.com/Falcion/UNITADE.md/wiki/Hotkeys
