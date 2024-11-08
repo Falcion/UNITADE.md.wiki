@@ -20,8 +20,8 @@ This modal includes two toggle settings to integrate it with other UNITADE featu
 
 - **Include in extensions registry:**
 
-   Enabling this setting will add "EVERY" sub-extension of the full filename to the
-   [default extensions][0], similar to the [on-load unsafe registry][1] but disregarding
+   Enabling this setting will add "TOTAL" extension of the full filename to the
+   [default extensions][0], similar to the [on-load registry][1] but disregarding
    [case-insensitive mode][2]. For example:
 
    ```powershell
@@ -34,8 +34,8 @@ This modal includes two toggle settings to integrate it with other UNITADE featu
 
 - **Include in code editor module:**
 
-   Enabling this setting will add "EVERY" sub-extension of the full filename to
-   the [code editor extensions][3], similar to the [on-load unsafe registry][1] while
+   Enabling this setting willadd "TOTAL" extension of the full filename to
+   the [code editor extensions][3], similar to the [on-load registry][1] while
    also disregarding [case-insensitive mode][2].
 
 > [!Warning]
@@ -48,6 +48,6 @@ instability and/or issues. For more details on this mode and how it behaves in e
 cases, see the corresponding article.
 
 [0]: https://github.com/Falcion/UNITADE.md/wiki/Extensions
-[1]: https://github.com/Falcion/UNITADE.md/wiki/On-load-unsafe-registry
+[1]: https://github.com/Falcion/UNITADE.md/wiki/On-load-registry
 [2]: https://github.com/Falcion/UNITADE.md/wiki/Case-insensitive-extensions-mode
 [3]: https://github.com/Falcion/UNITADE.md/wiki/Working-with-extensions
