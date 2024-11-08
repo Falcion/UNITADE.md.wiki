@@ -3,6 +3,7 @@ feature known as minimapping. This feature provides a condensed visual overview 
 the entire code file, enabling users to navigate and comprehend their code with
 greater efficiency.
 
+*Preview:*
 ![minimapping-preview](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/minimapping_preview.gif)
 
 > Minimapping is often called a "minimap." In code editors, a minimap is a scaled-down

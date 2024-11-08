@@ -12,6 +12,7 @@ Line numbers are a feature in visual configurations that assigns unique "line
 identifiers" to each line of code, meaning every line in the file has its own
 corresponding number.
 
+*Preview:*
 ![line_numbers_preview](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/line_numbers_preview.gif)
 
 ### Line Folding
@@ -20,6 +21,7 @@ Line folding, or simply "folding," is a visual configuration feature that allows
 users to collapse specific code blocks within a file, such as functions, imports/
 exports, and other elements.
 
+*Preview:*
 ![line_folding_preview](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/line_folding_preview.gif)
 
 ### Word Wrapping
@@ -30,6 +32,7 @@ onto the next line instead of extending horizontally off-screen.
 > [!Note]
 > Word wrapping behavior is largely dependent on screen width.
 
+*Preview:*
 ![word_wrapping_preview](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/word_wrapping_preview.gif)
 
 ### Theme

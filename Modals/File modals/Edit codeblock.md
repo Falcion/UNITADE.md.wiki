@@ -10,6 +10,7 @@ experience.
 To close the codeblock editor, press `Escape`. All changes save automatically, and
 if the codeblock is empty, it will not be deleted.
 
+*Preview:*
 ![modal_preview](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/edit_codeblock_modal_preview.gif)
 
 > [!Note]
