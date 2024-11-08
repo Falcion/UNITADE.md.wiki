@@ -16,4 +16,4 @@ if the codeblock is empty, it will not be deleted.
 > To apply syntax highlighting, specify the language in the opening fences, just
 > like in standard Markdown.
 
-[^1]: https://github.com/Falcion/UNITADE.md/wiki/Code-editor-module
+[^1]: <https://github.com/Falcion/UNITADE.md/wiki/Code-editor-module>
