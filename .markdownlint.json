@@ -1,6 +1,12 @@
 {
     "MD041": false,
     "MD013": {
-        "code_block_line_length": 2400
+        "code_block_line_length": 2400,
+        "tables": false
+    },
+    "no-inline-html": {
+        "allowed_elements": [
+            "br"
+        ]
     }
 }
