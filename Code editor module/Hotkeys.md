@@ -15,7 +15,7 @@ font size, respectively.
 ### Keyboard Hotkeys
 
 Keyboard hotkeys are based on the default configuration in Monaco Editor, which means
-they’re generally familiar and expected by users. Most of the essential hotkeys are
+they're generally familiar and expected by users. Most of the essential hotkeys are
 supported, categorized by their "command key" groups—either "CTRL+" combinations
 or "ALT+" combinations.
 
@@ -36,5 +36,5 @@ For more details about hotkeys, refer to:\
 ### Context Menu
 
 The context menu, accessible by right-clicking on the code, provides quick access
-to common actions without needing the keyboard. It also includes the editor’s command
+to common actions without needing the keyboard. It also includes the editor's command
 palette, enabling efficient navigation and command execution.
