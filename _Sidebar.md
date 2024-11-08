@@ -39,11 +39,14 @@
     - [View (Codemirror) - UNITADE_VIEW][36]
     - [View (Sourcecode) - UNITADE_VIEW_CODE][37]
 - [Modals][38]
-  - [Create file with extension][39]
-  - [Edit file extension][40]
-  - [Edit extension of multiple files][41]
-  - [Rename multiple files][42]
-  - [Rename folder][43]
+  - [Workspace modals][45]
+    - [Create file with extension][39]
+    - [Edit file extension][40]
+    - [Edit extension of multiple files][41]
+    - [Rename multiple files][42]
+    - [Rename folder][43]
+  - [File modals][46]
+    - [Edit codeblock][47]
 
 [0]: https://github.com/Falcion/UNITADE.md/wiki/Common-settings
 [1]: https://github.com/Falcion/UNITADE.md/wiki/Markdown-overcharge
@@ -90,3 +93,6 @@
 [42]: https://github.com/Falcion/UNITADE.md/wiki/Rename-multiple-files
 [43]: https://github.com/Falcion/UNITADE.md/wiki/Rename-folder
 [44]: https://github.com/Falcion/UNITADE.md/wiki/Hotkeys
+[45]: https://github.com/Falcion/UNITADE.md/wiki/Workspace-modals
+[46]: https://github.com/Falcion/UNITADE.md/wiki/File-modals
+[47]: https://github.com/Falcion/UNITADE.md/wiki/Edit-codeblock
