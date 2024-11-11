@@ -32,12 +32,13 @@
 - [Compatibility module][29]
 - [API][30]
   - [Plugin API for integrations][31]
-  - [About views and registries][32]
-  - [About files and workspaces][33]
-  - [Phantom views and extensions][34]
   - [Custom views][35]
     - [View (Codemirror) - UNITADE_VIEW][36]
     - [View (Sourcecode) - UNITADE_VIEW_CODE][37]
+- [Knowledge base][48]
+  - [About views and registries][32]
+  - [About files and workspaces][33]
+  - [Phantom views and extensions][34]
 - [Modals][38]
   - [Workspace modals][45]
     - [Create file with extension][39]
@@ -96,3 +97,4 @@
 [45]: https://github.com/Falcion/UNITADE.md/wiki/Workspace-modals
 [46]: https://github.com/Falcion/UNITADE.md/wiki/File-modals
 [47]: https://github.com/Falcion/UNITADE.md/wiki/Edit-codeblock
+[48]: https://github.com/Falcion/UNITADE.md/wiki/Knowledge-base
