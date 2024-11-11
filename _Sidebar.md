@@ -33,8 +33,8 @@
 - [API][30]
   - [Plugin API for integrations][31]
   - [Custom views][35]
-    - [View (Codemirror) - UNITADE_VIEW][36]
-    - [View (Sourcecode) - UNITADE_VIEW_CODE][37]
+    - [View (CodeMirror)][36]
+    - [View (Monaco)][37]
 - [Knowledge base][48]
   - [About views and registries][32]
   - [About files and workspaces][33]
@@ -85,8 +85,8 @@
 [33]: https://github.com/Falcion/UNITADE.md/wiki/About-files-and-workspaces
 [34]: https://github.com/Falcion/UNITADE.md/wiki/Phantom-views-and-extensions
 [35]: https://github.com/Falcion/UNITADE.md/wiki/Custom-views
-[36]: https://github.com/Falcion/UNITADE.md/wiki/View-(Codemirror)---UNITADE_VIEW
-[37]: https://github.com/Falcion/UNITADE.md/wiki/View-(Sourcecode)---UNITADE_VIEW_CODE
+[36]: https://github.com/Falcion/UNITADE.md/wiki/View-(CodeMirror)
+[37]: https://github.com/Falcion/UNITADE.md/wiki/View-(Monaco)
 [38]: https://github.com/Falcion/UNITADE.md/wiki/Modals
 [39]: https://github.com/Falcion/UNITADE.md/wiki/Create-file-with-extension
 [40]: https://github.com/Falcion/UNITADE.md/wiki/Edit-file-extension
