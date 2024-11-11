@@ -29,7 +29,7 @@ This modal includes two toggle settings to integrate it with other UNITADE featu
    example.conf.dat.dts
 
    # Output for the extensions ("extensions" setting):
-   ['conf', 'dat', 'dts']
+   ['conf.dat.dts']
    ```
 
 - **Include in code editor module:**
