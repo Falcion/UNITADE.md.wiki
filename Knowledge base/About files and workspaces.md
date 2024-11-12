@@ -92,7 +92,7 @@ CodeMirror 6 extension.
 
 The API for building editor extensions is unconventional and requires a basic
 understanding of CM6's architecture. This section provides enough context and
-examples to help you get started. For more detailed information, refer to the 
+examples to help you get started. For more detailed information, refer to the
 [CodeMirror 6 documentation](https://codemirror.net/docs/).
 
 > While CM6 supports several types of extensions, two common ones are
