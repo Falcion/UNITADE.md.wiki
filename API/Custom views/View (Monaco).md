@@ -44,7 +44,7 @@ prepared infrastructure item (context, settings) and allows users to view files
 as code.
 
 > [!Note]
-> For more practical information, it is recommended to review the corresponding 
+> For more practical information, it is recommended to review the corresponding
 > code source:
 > [View source code.](https://github.com/Falcion/UNITADE.md/blob/main/source/components/views/view_monaco.ts)
 
