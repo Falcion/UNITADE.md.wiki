@@ -16,13 +16,13 @@ The view registry, referenced as `viewRegistry` in Obsidian's runtime API, provi
 several useful functions. One notable feature is its ability to "read" everything
 related to views and their extensions (types).
 
-1. **Hidden State of View Registry (Field `_`):**
+- **Hidden State of View Registry (Field `_`):**
 
    Contains three types of view-extensions: "extensions updated," "view-registered,"
    and "view-unregistered," each storing relevant data.
 
-   > [!Note]
-   > Their type is `[{}]`, so to access the data, use `[0]`.
+> [!Note]
+> Their type is `[{}]`, so to access the data, use `[0]`.
 
    Each contains various instances with names and more. More details will be added
    to the API module as `.d.ts` files are specified.
@@ -35,12 +35,12 @@ related to views and their extensions (types).
    Through these parameters, you can access leafs, parent methods, functions, files,
    etc. Keep in mind, the view registry's subdata state can already be "ejected."
 
-   > [!Important]
-   > While "extensions-updated" provides ample information on the view registry,
-   > other data types ("view-registered" and "view-unregistered") often contain
-   > empty objects.
+> [!Important]
+> While "extensions-updated" provides ample information on the view registry,
+> other data types ("view-registered" and "view-unregistered") often contain
+> empty objects.
 
-2. **Accessing "Dictionaries" in the View Registry:**
+- **Accessing "Dictionaries" in the View Registry:**
 
    The view registry has two main dictionaries: one maps the view by type (name)
    with keys for view type and values as factory functions (or delegates).
@@ -79,7 +79,7 @@ related to views and their extensions (types).
    }
    ```
 
-3. **Various Methods:**
+- **Various Methods:**
 
    The view registry provides methods to register extensions for views, register
    views by extension, check if an extension is registered, and more.
