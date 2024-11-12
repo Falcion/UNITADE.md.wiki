@@ -14,6 +14,10 @@ write documentation for projects. Over time, it has grown into a powerful tool t
 offers users an experience similar to working within a code editor, allowing for
 much greater flexibility and functionality within Obsidian.
 
+> [!Note]
+> With UNITADE, feature setting "Detect all file extensions" is obsolete and is
+> not required.
+
 The plugin supports any language that Obsidian itself supports, although certain
 translations may not be available yet.
 
