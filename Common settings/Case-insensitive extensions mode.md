@@ -28,7 +28,7 @@ generator-function which creates $n*2^n$ combinations of upper- and lower-cases
 symbols for the extension, meaning:
 
 ```bash
-txt -> [txT, tXt, Txt, tXT... TXT];
+txt -> [txT, tXt, Txt, tXT... TXT]
 ```
 
 This feature is not turned on by default because of it's RAM usage and common
