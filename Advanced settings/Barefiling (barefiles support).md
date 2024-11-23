@@ -3,7 +3,7 @@ without extensions (for example, `data` or `config`).
 
 > [!Note]
 > Barefiling mode renders an "empty" extension in the Obsidian Vault. You can achieve
-> the same result by inserting `;;` in the input of any settings block.
+> the same result by inserting `>>` in the input of any settings block.
 
 **Here is an example of the program implementation (may differ in source):**
 
