@@ -5,8 +5,8 @@ Both have unique IDs, rendering behaviors, etc. Users can assign them to extensi
 in different ways provided by the plugin itself or through the public APIs of both
 Obsidian and UNITADE.
 
-• [View (CodeMirror)][36]
-• [View (Monaco)][37]
+- [View (CodeMirror)][36]
+- [View (Monaco)][37]
 
 Both views are dependent on external technologies, integrated either in Obsidian
 by default (Obsidian bases its functionality on [CodeMirror][0]) or by compiling

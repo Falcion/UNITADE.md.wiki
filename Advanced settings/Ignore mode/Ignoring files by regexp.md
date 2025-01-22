@@ -1,9 +1,9 @@
 > [!Note]  
-> This setting is dedicated to "ignore mode," meaning it works ONLY FOR  
+> This setting is dedicated to "ignore mode," meaning it works ONLY FOR
 > OLR/OLUR systems.  
 >
 > More about it:  
-> ["Ignore mode"][0]  
+> ["Ignore mode"][0]
   
 [0]: https://github.com/Falcion/UNITADE.md/wiki/Ignore-mode  
   
@@ -15,9 +15,9 @@ is recommended not to touch this feature.
 It uses the default `RegExpConstructor` (`RegExp`) built into JavaScript. It does
 not send any custom flags during the testing procedure of a filename with a given
 regular expression. Additionally, before applying the "mask," it attempts to parse
-it from a string into the regexp (see `_mask` assignment).  
+it from a string into the regexp (see `_mask` assignment).
   
-**Here is an example of the program implementation (may differ in source):**  
+**Here is an example of the program implementation (may differ in source):**
   
 ```typescript  
  if (this.settings.is_ignore) {  
@@ -38,9 +38,9 @@ it from a string into the regexp (see `_mask` assignment).
         }  
     }  
 }  
-```  
+```
   
 > [!Important]  
-> Because ignore mode works "raw-to-raw," it can cause unexpected behavior for  
-> the user due to spaces, trims, symbols like `\n`, `\t`, etc. Be careful with  
-> your input in these settings.  
+> Because ignore mode works "raw-to-raw," it can cause unexpected behavior for
+> the user due to spaces, trims, symbols like `\n`, `\t`, etc. Be careful with
+> your input in these settings.

@@ -3,6 +3,7 @@ through the file navigation menu. By right-clicking on a selected range of files
 you can change their names.
 
 *Preview:*
+
 ![modal_preview](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/rename_multiple_files_modal_preview.gif)
 
 > [!Note]

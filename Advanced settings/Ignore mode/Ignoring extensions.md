@@ -13,4 +13,4 @@ extensions. It ignores "case-insensitive" mode and checks "raw-to-raw" extension
 > [!Important]  
 > Because ignore mode works "raw-to-raw," it can cause unexpected behavior for
 > the user due to spaces, trims, symbols like `\n`, `\t`, etc. Be careful with
-> your input in these settings.  
+> your input in these settings.
