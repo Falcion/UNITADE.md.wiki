@@ -42,7 +42,7 @@ While some updates can be appended, others require “parsing” or “migrating
 align with new workflows and features. Below is a table summarizing version (or
 generation) changes and the associated logic behind each update.
 
-| Version (or Generation) | Changes (Parsing) |
+| Version (or Generation) from which migration happens | Changes (Parsing) |
 | :----------------------: | :---------------: |
 | v1.*                     | 1. Replace "`,`" with "`>`" in "`extensions`"<br>2. Rename "`force_extensions`" to "`forced_extensions`"<br>3. Rename "`is_dynamic_on`" to "`is_onload`" |
 | v2.0.*                   | 1. Replace "`,`" with "`>`" in "`extensions`"<br>2. Replace "`,`" with "`>`" in "`grouped_extensions`" |
