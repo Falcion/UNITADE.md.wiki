@@ -153,6 +153,24 @@ is a factory function that returns an instance of the view.
    });
    ```
 
+### Default views
+
+Obsidian contains "default views", meaning views assigned in the instance by default,
+there is a list of this views (with ids):
+
+| Assignment (which data represented by view) | ID |
+| :-: | :-: |
+| Markdown | `markdown` |
+| Images | `image` |
+| Audio | `audio` |
+| Video | `video` |
+| PDF | `pdf` |
+| Canvas (Obsidian) | `canvas` |
+
+For extensions read next chapter, and keep in mind: you can assign custom views,
+even from different plugins (MAKE.md for example), but it is not guaranteed to
+work properly with given file.
+
 ### Practical Note on Views
 
 There is a significant difference between `ItemView` in the API example and `TextFileView`.

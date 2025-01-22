@@ -18,6 +18,10 @@ it easy for users unfamiliar with coding. It looks like this:
 markdown: json> txt> pgb; pdf: pdf; video: webm;
 ```
 
+> [!Note]
+> More about views, registries and etc. read at knowledge base page:
+> ["About views and registries"](https://github.com/Falcion/UNITADE.md/wiki/About-views-and-registries#default-views)
+
 Let's break this input down:
 
 1. The symbols before the colon (`:`) are the views from the Obsidian
