@@ -21,6 +21,10 @@ markdown: json> txt> pgb; pdf: pdf; video: webm;
 > [!Note]
 > More about views, registries and etc. read at knowledge base page:
 > ["About views and registries"](https://github.com/Falcion/UNITADE.md/wiki/About-views-and-registries#default-views)
+>
+> Possible views (and their ids), both default and custom (by UNITADE) can be
+> checked in specified page:
+> <https://github.com/Falcion/UNITADE.md/wiki/Views-and-their-extensions>
 
 Let's break this input down:
 

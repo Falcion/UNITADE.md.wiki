@@ -158,6 +158,10 @@ is a factory function that returns an instance of the view.
 Obsidian contains "default views", meaning views assigned in the instance by default,
 there is a list of this views (with ids):
 
+> [!Note]
+> More context about table of views, their extensions and ids see in specified page:
+> <https://github.com/Falcion/UNITADE.md/wiki/Views-and-their-extensions>
+
 | Assignment (which data represented by view) | ID |
 | :-: | :-: |
 | Markdown | `markdown` |

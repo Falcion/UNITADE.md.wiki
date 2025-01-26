@@ -48,6 +48,8 @@
     - [Rename folder][43]
   - [File modals][46]
     - [Edit codeblock][47]
+- [Contexts][49]
+  - [Views and their registries][50]
 
 [0]: https://github.com/Falcion/UNITADE.md/wiki/Common-settings
 [1]: https://github.com/Falcion/UNITADE.md/wiki/Markdown-overcharge
@@ -98,3 +100,5 @@
 [46]: https://github.com/Falcion/UNITADE.md/wiki/File-modals
 [47]: https://github.com/Falcion/UNITADE.md/wiki/Edit-codeblock
 [48]: https://github.com/Falcion/UNITADE.md/wiki/Knowledge-base
+[49]: https://github.com/Falcion/UNITADE.md/wiki/Contexts
+[50]: https://github.com/Falcion/UNITADE.md/wiki/Views-and-their-extensions
