@@ -23,6 +23,7 @@ Obsidian also has many default non-conventional views, i.e. either systemic or
 other, the result of which is unknown and chaotic:
 
 | Assignment (which data represented by view) | ID |
+| :-: | :-: |
 | Backlinks | `backlink` |
 | Bookmarks | `bookmark` |
 | File explorer | `file-explorer` |
@@ -40,6 +41,7 @@ UNITADE not only allows you to work with views, but also provides its own
 for performing its basic tasks:
 
 | Assignment (which data represented by view) | ID |
+| :-: | :-: |
 | Monaco (Code view) | `codeview` |
 | Codemirror (Mirror view)\* | `mirrorview` |
 
