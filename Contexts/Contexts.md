@@ -7,5 +7,9 @@ document.
 The current list of contexts:
 
 - [Views and their registries][50]
+- [Safe-mode matrix][52]
+- [Global matrix of extensions][53]
 
 [50]: https://github.com/Falcion/UNITADE.md/wiki/Views-and-their-extensions
+[52]: https://github.com/Falcion/UNITADE.md/wiki/Safe-mode-matrix
+[53]: https://github.com/Falcion/UNITADE.md/wiki/Global-matrix-of-extensions

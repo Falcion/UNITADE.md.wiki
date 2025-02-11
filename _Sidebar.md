@@ -13,6 +13,7 @@
   - [Silencing errors][11]
 - [Advanced settings][12]
   - [Forced extensions][13]
+  - [Safe-mode for extensions][51]
   - [On-load registry][14]
   - [On-load unsafe registry][15]
   - [Barefiling (barefiles support)][16]
@@ -50,6 +51,8 @@
     - [Edit codeblock][47]
 - [Contexts][49]
   - [Views and their registries][50]
+  - [Safe-mode matrix][52]
+  - [Global matrix of extensions][53]
 
 [0]: https://github.com/Falcion/UNITADE.md/wiki/Common-settings
 [1]: https://github.com/Falcion/UNITADE.md/wiki/Markdown-overcharge
@@ -102,3 +105,6 @@
 [48]: https://github.com/Falcion/UNITADE.md/wiki/Knowledge-base
 [49]: https://github.com/Falcion/UNITADE.md/wiki/Contexts
 [50]: https://github.com/Falcion/UNITADE.md/wiki/Views-and-their-extensions
+[51]: https://github.com/Falcion/UNITADE.md/wiki/Safe-mode-for-extensions
+[52]: https://github.com/Falcion/UNITADE.md/wiki/Safe-mode-matrix
+[53]: https://github.com/Falcion/UNITADE.md/wiki/Global-matrix-of-extensions
