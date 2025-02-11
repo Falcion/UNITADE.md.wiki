@@ -49,6 +49,9 @@ generation) changes and the associated logic behind each update.
 | v2.1.*                   | 1. Replace "`;`" with "`>`" in "`extensions`"<br>2. Replace "`;`" with "`>`" in "`grouped_extensions`"<br>3. Replace "`;`" with "`>`" in "`forced_extensions`"<br>4. Replace "`;`" with "`>`" in "`ignore_extensions`"<br>5. Replace "`;`" with "`>`" in "`ignore_masks`" |
 | v2.4.*                   | Same as v2.1.* |
 
+> [!Note]
+> Compatibility module also works with mobile config.
+
 For more details on the Compatibility Module, version mapping, and more, please
 refer to the source code:\
 [/compatibility.ts](https://github.com/Falcion/UNITADE.md/blob/main/source/addons/compatibility.ts)
