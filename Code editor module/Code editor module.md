@@ -24,6 +24,7 @@ The Code Editor module includes several subcategories:
 - [Minimapping][24]
 - [Validations][25]
 - [Working with fonts][26]
+- [Copy-paste problematics][54]
 
 > [!Note]
 > For details on code rendering, see the specified view and context categories.
@@ -35,3 +36,4 @@ The Code Editor module includes several subcategories:
 [24]: https://github.com/Falcion/UNITADE.md/wiki/Minimapping  
 [25]: https://github.com/Falcion/UNITADE.md/wiki/Validations  
 [26]: https://github.com/Falcion/UNITADE.md/wiki/Working-with-fonts
+[54]: https://github.com/Falcion/UNITADE.md/wiki/Copy-paste-problematics

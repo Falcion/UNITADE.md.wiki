@@ -28,6 +28,7 @@
   - [Validations][25]
   - [Working with fonts][26]
   - [Hotkeys][44]
+  - [Copy-paste problematics][54]
 - [Additionals][27]
   - [Debug mode][28]
 - [Compatibility module][29]
@@ -108,3 +109,4 @@
 [51]: https://github.com/Falcion/UNITADE.md/wiki/Safe-mode-for-extensions
 [52]: https://github.com/Falcion/UNITADE.md/wiki/Safe-mode-matrix
 [53]: https://github.com/Falcion/UNITADE.md/wiki/Global-matrix-of-extensions
+[54]: https://github.com/Falcion/UNITADE.md/wiki/Copy-paste-problematics
