@@ -41,15 +41,18 @@
   - [About views and registries][32]
   - [About files and workspaces][33]
   - [Phantom views and extensions][34]
-- [Modals][38]
-  - [Workspace modals][45]
-    - [Create file with extension][39]
-    - [Edit file extension][40]
-    - [Edit extension of multiple files][41]
-    - [Rename multiple files][42]
-    - [Rename folder][43]
-  - [File modals][46]
-    - [Edit codeblock][47]
+- [UI/UX][55]
+  - [Commands][56]
+  - [Status bar][57]
+  - [Modals][38]
+    - [Workspace modals][45]
+      - [Create file with extension][39]
+      - [Edit file extension][40]
+      - [Edit extension of multiple files][41]
+      - [Rename multiple files][42]
+      - [Rename folder][43]
+    - [File modals][46]
+      - [Edit codeblock][47]
 - [Contexts][49]
   - [Views and their registries][50]
   - [Safe-mode matrix][52]
@@ -110,3 +113,6 @@
 [52]: https://github.com/Falcion/UNITADE.md/wiki/Safe-mode-matrix
 [53]: https://github.com/Falcion/UNITADE.md/wiki/Global-matrix-of-extensions
 [54]: https://github.com/Falcion/UNITADE.md/wiki/Copy-paste-problematics
+[55]: https://github.com/Falcion/UNITADE.md/wiki/UI-UX
+[56]: https://github.com/Falcion/UNITADE.md/wiki/Commands
+[57]: https://github.com/Falcion/UNITADE.md/wiki/Status-bar
