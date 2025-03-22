@@ -1,25 +1,40 @@
-Like any other plugin, UNITADE depends on some files, in particular, on the config file. In the Obsidian system it is represented by the `data.json` file, and in the context of the UNITADE plugin only by it. This plugin does not interact with the file system in any way except for the Obsidian API and therefore, is guided only by this file.
+Like any other plugin, UNITADE depends on some files, in particular, on the config
+file. In the Obsidian system it is represented by the `data.json` file, and in the
+context of the UNITADE plugin only by it. This plugin does not interact with the
+file system in any way except for the Obsidian API and therefore, is guided only
+by this file.
 
-The config, unlike the settings, has hidden fields, "static" (more on this terminology later) fields and other functional grouping.
+The config, unlike the settings, has hidden fields, "static" (more on this terminology
+later) fields and other functional grouping.
 
 ### Config structure
 
-The order of the fields is equivalent to their visual arrangement in the settings (with only a few exceptions), and is divided into several blocks:
+The order of the fields is equivalent to their visual arrangement in the settings
+(with only a few exceptions), and is divided into several blocks:
 
-- "external" settings, such settings that designate themselves and are in a "general group" (not to be confused with categories);
-- "nested" settings, they are complex objects and usually designate modules (even more often, they contain the `enabled` field);
-	- nested settings are divided into several groups, which are defined by the functionality and documentation of the plugin:
-		- mobile extensions group (designated as `mobile_settings`);
-		- code editor module (designated as `code_editor_settings`);
-		- status bar module (designated as `status_bar`), which contains a subgroup:
-			- file extension registration (as `registered_extensions`);
-- "confuse" settings, they are hidden or system settings, there are only a few of them:
-	- field `errors` of type `Record<string, string>`, which indicates errors and their cause (localized);
-	- field `SYS_FONTSIZE_MIN` - static parameter of the minimum font size in the code editor view;
-	- field `SYS_FONTSIZE_MAX` - static parameter of the maximum font size in the code editor view;
+- "external" settings, such settings that designate themselves and are in a "general
+  group" (not to be confused with categories);
+- "nested" settings, they are complex objects and usually designate modules (even
+  more often, they contain the `enabled` field);
+  - nested settings are divided into several groups, which are defined by the
+    functionality and documentation of the plugin:
+    - mobile extensions group (designated as `mobile_settings`);
+    - code editor module (designated as `code_editor_settings`);
+    - status bar module (designated as `status_bar`), which contains a subgroup:
+      - file extension registration (as `registered_extensions`);
+- "confuse" settings, they are hidden or system settings, there are only a few
+  of them:
+  - field `errors` of type `Record<string, string>`, which indicates errors and
+    their cause (localized);
+  - field `SYS_FONTSIZE_MIN` - static parameter of the minimum font size in the
+    code editor view;
+  - field `SYS_FONTSIZE_MAX` - static parameter of the maximum font size in the
+    code editor view;
 
 > [!Note]
-> Static fields are those config fields that are changed through the `data.json` config instance itself during subsequent force loading (calling the private `loadData()` method).
+> Static fields are those config fields that are changed through the `data.json`
+> config instance itself during subsequent force loading (calling the private
+> `loadData()` method).
 
 ### Default instance of settings
 
