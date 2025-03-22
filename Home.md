@@ -21,6 +21,10 @@ much greater flexibility and functionality within Obsidian.
 The plugin supports any language that Obsidian itself supports, although certain
 translations may not be available yet.
 
+> [!Important]
+> About media and other brand's elements, read this page:
+> ["Brandbook of UNITADE"][65]
+
 Users are encouraged to contribute translations, not only for the plugin but also
 for this wiki, which will benefit from the community’s input. For guidelines on how
 to contribute, please refer to the [Contribution Policy of UNITADE](https://github.com/Falcion/UNITADE.md/blob/main/.github/CONTRIBUTING.md)
@@ -28,3 +32,5 @@ and the general [GitHub Documentation on Contributing to a Project](https://docs
 
 By contributing to UNITADE.md, you help build a more inclusive and comprehensive
 experience for all users.
+
+[65]: https://github.com/Falcion/UNITADE.md/wiki/Brandbook

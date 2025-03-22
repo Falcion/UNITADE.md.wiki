@@ -7,7 +7,9 @@ the use of not exactly a trademark but merely the name of a relatively popular p
 > its project’s media resources (except in cases of MIT/CC-BY-SA-4.0 violations).
 > Please regard this as advice or a handbook with answers to common questions.
 
-### About the Name
+## Guidelines
+
+### About the name
 
 The project name **UNITADE.md** (full name) should be written as one word; quotes
 may be used (preferably French `« »` or typographic `″ ″` quotes). The name "UNITADE"
@@ -35,7 +37,7 @@ Transliteration into other alphabets, such as Cyrillic, is also discouraged; whe
 possible, always use the project name in English, following the simple rule:
 "Use it well".
 
-### About the Logo and Other Elements
+### About the logo and other elements
 
 Duplication of text and text on the logo (see media files) is allowed, as this
 format accounts for cases when images might not load or for purely functional
@@ -89,3 +91,23 @@ Here is what is not allowed:
 > doing so results in an element that is not associated with the UNITADE project.
 > Therefore, this is considered an edge case. Always remember the rule "Use it well"
 > when addressing such matters.
+
+## Gallery
+
+This is some presentation of media files which are storaged under "`ROOT/media/`
+directory:
+
+> [!Note]
+> You can see Figma's (`.fig`) [file](https://github.com/Falcion/UNITADE.md/blob/main/media/UNITADE.md%20-%20design%20file.fig)
+> in the same directory in repository.\
+> Be aware ALL of media is licensed under CC-BY-SA-4.0 License.
+
+### Light-themed
+
+![UNITADE.md - logo and title (cut).svg](https://raw.githubusercontent.com/Falcion/UNITADE.md/refs/heads/main/media/UNITADE.md%20-%20logo%20and%20title%20(cut).svg)
+![UNITADE.md - logo and title (cut) without DESC.svg](https://raw.githubusercontent.com/Falcion/UNITADE.md/refs/heads/main/media/UNITADE.md%20-%20logo%20and%20title%20(cut)%20without%20DESC.svg)
+
+### Dark-themed
+
+![UNITADE.md - logo and title (cut) - DARK THEME.svg](https://raw.githubusercontent.com/Falcion/UNITADE.md/refs/heads/main/media/UNITADE.md%20-%20logo%20and%20title%20(cut)%20-%20DARK%20THEME.svg)
+![UNITADE.md - logo and title (cut) - DARK THEME without DESC.svg](https://raw.githubusercontent.com/Falcion/UNITADE.md/refs/heads/main/media/UNITADE.md%20-%20logo%20and%20title%20(cut)%20-%20DARK%20THEME%20without%20DESC.svg)
