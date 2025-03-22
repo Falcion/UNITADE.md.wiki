@@ -13,7 +13,6 @@
   - [Silencing errors][11]
 - [Advanced settings][12]
   - [Forced extensions][13]
-  - [Safe-mode for extensions][51]
   - [On-load registry][14]
   - [On-load unsafe registry][15]
   - [Barefiling (barefiles support)][16]
@@ -31,12 +30,15 @@
   - [Copy-paste problematics][54]
 - [Additionals][27]
   - [Debug mode][28]
+  - [Safe-mode setting][60]
 - [Compatibility module][29]
 - [API][30]
   - [Plugin API for integrations][31]
   - [Custom views][35]
     - [View (CodeMirror)][36]
     - [View (Monaco)][37]
+  - [Config][63]
+  - [Localisation][64]
 - [Knowledge base][48]
   - [About views and registries][32]
   - [About files and workspaces][33]
@@ -53,10 +55,14 @@
       - [Rename folder][43]
     - [File modals][46]
       - [Edit codeblock][47]
+    - [Customs][58]
+      - [Prompt-modals][59]
 - [Contexts][49]
   - [Views and their registries][50]
   - [Safe-mode matrix][52]
   - [Global matrix of extensions][53]
+  - [Keybinds of commands][61]
+  - [Localisations context][62]
 
 [0]: https://github.com/Falcion/UNITADE.md/wiki/Common-settings
 [1]: https://github.com/Falcion/UNITADE.md/wiki/Markdown-overcharge
@@ -109,10 +115,16 @@
 [48]: https://github.com/Falcion/UNITADE.md/wiki/Knowledge-base
 [49]: https://github.com/Falcion/UNITADE.md/wiki/Contexts
 [50]: https://github.com/Falcion/UNITADE.md/wiki/Views-and-their-extensions
-[51]: https://github.com/Falcion/UNITADE.md/wiki/Safe-mode-for-extensions
 [52]: https://github.com/Falcion/UNITADE.md/wiki/Safe-mode-matrix
 [53]: https://github.com/Falcion/UNITADE.md/wiki/Global-matrix-of-extensions
 [54]: https://github.com/Falcion/UNITADE.md/wiki/Copy-paste-problematics
 [55]: https://github.com/Falcion/UNITADE.md/wiki/UI-UX
 [56]: https://github.com/Falcion/UNITADE.md/wiki/Commands
 [57]: https://github.com/Falcion/UNITADE.md/wiki/Status-bar
+[58]: https://github.com/Falcion/UNITADE.md/wiki/Customs
+[59]: https://github.com/Falcion/UNITADE.md/wiki/Prompt-modals
+[60]: https://github.com/Falcion/UNITADE.md/wiki/Safe-mode
+[61]: https://github.com/Falcion/UNITADE.md/wiki/Keybinds-of-commands
+[62]: https://github.com/Falcion/UNITADE.md/wiki/Localisations-context
+[63]: https://github.com/Falcion/UNITADE.md/wiki/Config
+[64]: https://github.com/Falcion/UNITADE.md/wiki/Localisation

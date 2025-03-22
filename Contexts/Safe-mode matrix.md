@@ -7,7 +7,7 @@
 [53]: https://github.com/Falcion/UNITADE.md/wiki/Global-matrix-of-extensions
 
 Safe mode works with many extensions. Here is a matrix that displays the entire
-array of extensions:  
+array of extensions which are prohibited to work with safe moe:  
 
 | Extension | Markdown | Codeview |
 |:---------:|:--------:|:--------:|

@@ -1,6 +1,10 @@
 UNITADE supports displaying any file as it is in your Obsidian Vault and
 allows you to "read" it, but this setting has its own prerequisites:
 
+> [!Note]
+> This extensions system also known as "extensions as markdown" because it
+> displays files as markdown of Obsidian's processor (meaning parser).
+
 1. While it is the fastest way to enable file reading in your Vault,
    you need to understand that this setting treats every extension as
    a Markdown file (`markdown` view in the Obsidian registry). This

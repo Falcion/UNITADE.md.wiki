@@ -42,6 +42,20 @@ as code rather than in "Obsidian's Markdown Markup"[^1].
 > of files in real time, with no need for restarts, registry resets, or additional
 > steps.
 
+### Minor Features
+
+The extensions setting has minor features, or "hacks," like it was mentioned in
+the setting of "extensions as markown":
+
+1. If you type `>>` in the input, it will support files without extensions. In
+   the plugin environment, these are called "barefiles," and their support is referred
+   to as "barefiling." After this input, your Vault will accept files like `data`
+   or `config` with no extensions.
+2. The input splitter for extensions trims extensions ONLY AT THE START, so you
+   can include spaces to visually "separate" your inputs.
+   - If the input is `' '` (or entered as `> >` by the user), it won't be trimmed
+     and will remain the same.
+
 [^1]: <https://www.markdownguide.org/tools/obsidian/>
 
 [2]: https://github.com/Falcion/UNITADE.md/wiki/Extensions

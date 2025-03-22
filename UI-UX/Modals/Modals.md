@@ -17,6 +17,8 @@ one modal):
 
 - [Workspace Modals][45]
 - [File Modals][46]
+- [Customs][58]
 
 [45]: https://github.com/Falcion/UNITADE.md/wiki/Workspace-modals  
 [46]: https://github.com/Falcion/UNITADE.md/wiki/File-modals
+[58]: https://github.com/Falcion/UNITADE.md/wiki/Customs
