@@ -1,4 +1,5 @@
 - [Introduction](./)
+- [Brandbook][65]
 - [Common settings][0]
   - [Markdown overcharge][1]
   - [Extensions][2]
@@ -128,3 +129,4 @@
 [62]: https://github.com/Falcion/UNITADE.md/wiki/Localisations-context
 [63]: https://github.com/Falcion/UNITADE.md/wiki/Config
 [64]: https://github.com/Falcion/UNITADE.md/wiki/Localisation
+[65]: https://github.com/Falcion/UNITADE.md/wiki/Brandbook
