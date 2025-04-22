@@ -1,6 +1,11 @@
 **Table of contents:**
 
-- ...
+- [Error: Attempting to register an existing view type](#error-attempting-to-register-an-existing-view-type)
+  - [What do I do?](#what-do-i-do)
+- [How do I edit custom files only as markdown, not code editor?](#how-do-i-edit-custom-files-only-as-markdown-not-code-editor)
+  - [What do I do?](#what-do-i-do-1)
+
+Here are answers to frequently asked questions (FAQ).
 
 ### Error: Attempting to register an existing view type
 
