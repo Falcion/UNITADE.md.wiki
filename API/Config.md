@@ -36,6 +36,13 @@ The order of the fields is equivalent to their visual arrangement in the setting
 > config instance itself during subsequent force loading (calling the private
 > `loadData()` method).
 
+Static field `advanced_silencing_errors` is affiliated with other feature of UNITADE
+created and used only for development and advanced usage of Obsidian:\
+[Silencing errors - global](./../Error%20handling/Silencing%20errors%20-%20global.md)
+
+**If you don't know how Obsidian, plugin or just code works - do not touch this param
+under any circumstances.**
+
 ### Default instance of settings
 
 From code's perspective, default settings look like this:
@@ -108,6 +115,11 @@ export const DEFAULT_SETTINGS: UNITADE_SETTINGS = {
         current_processor: true,
         current_display: true,
         cursor_position: true,
+    }
+
+    advanced_silencing_errors: {
+        // This are additional signatures that user can silence
+        signatures: "",
     }
 }
 ```

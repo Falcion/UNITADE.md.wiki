@@ -12,6 +12,7 @@
   - [Reloading registries][9]
 - [Error handling][10]
   - [Silencing errors][11]
+  - [Silencing errors - global][66]
 - [Advanced settings][12]
   - [Forced extensions][13]
   - [On-load registry][14]
@@ -130,3 +131,4 @@
 [63]: https://github.com/Falcion/UNITADE.md/wiki/Config
 [64]: https://github.com/Falcion/UNITADE.md/wiki/Localisation
 [65]: https://github.com/Falcion/UNITADE.md/wiki/Brandbook
+[66]: https://github.com/Falcion/UNITADE.md/wiki/Error-silencing-global
