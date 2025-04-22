@@ -30,9 +30,9 @@ to them and they are tied to a system of third-party modals that require a promp
    ["Code editor extensions"][22]
 
 > [!Important]
-> This command invokes a prompt-modal[^59] which output WOULDN'T BE PARSED, meaning
-> input provided as "it is". This command also ignores any "sinergies" between two
-> modes of parsing extensions, so, if you put extensions as any mode[^2][^22],
+> This command invokes a prompt-modal[^59] which output WILL BE PARSED, meaning
+> input provided as "it is" in settings. This command ignores any "sinergies" between
+> two modes of parsing extensions, so, if you put extensions as any mode[^2][^22],
 > they also would be integrated as "it is", into extensions as given mode.
 >
 > This setting also ignores safe-mode, which provides "brute-force" functionality
