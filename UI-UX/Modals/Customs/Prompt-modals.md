@@ -2,7 +2,7 @@ Prompt modal is a generalized modal which only returns embedded value of user's 
 It's functionality is primitive: read and return input, where his contrustor accepts
 from unique only an locale item and module to correctly name and translate it's elements.
 
-*Showcase:*
+*Showcase:*\
 ![showcase](https://github.com/Falcion/UNITADE.md/blob/main/docs/images/prompt-modal-showcase.gif?raw=true)
 
 Codebase of given prompt:
