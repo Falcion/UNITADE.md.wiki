@@ -131,4 +131,4 @@
 [63]: https://github.com/Falcion/UNITADE.md/wiki/Config
 [64]: https://github.com/Falcion/UNITADE.md/wiki/Localisation
 [65]: https://github.com/Falcion/UNITADE.md/wiki/Brandbook
-[66]: https://github.com/Falcion/UNITADE.md/wiki/Error-silencing-global
+[66]: https://github.com/Falcion/UNITADE.md/wiki/Silencing-errors---global
