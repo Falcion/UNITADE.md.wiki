@@ -1,5 +1,6 @@
 - [Introduction](./)
 - [Brandbook][65]
+- [FAQ][67]
 - [Common settings][0]
   - [Markdown overcharge][1]
   - [Extensions][2]
@@ -132,3 +133,4 @@
 [64]: https://github.com/Falcion/UNITADE.md/wiki/Localisation
 [65]: https://github.com/Falcion/UNITADE.md/wiki/Brandbook
 [66]: https://github.com/Falcion/UNITADE.md/wiki/Silencing-errors---global
+[67]: https://github.com/Falcion/UNITADE.md/wiki/FAQ
